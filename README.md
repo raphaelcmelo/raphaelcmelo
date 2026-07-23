@@ -77,15 +77,15 @@ Ambiente com múltiplos serviços rodando em container, com proxy reverso e gere
 
 ## 📊 Estatísticas
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=raphaelcmelo\&show_icons=true\&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=raphaelrcmelo\&show_icons=true\&theme=tokyonight)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=raphaelcmelo\&layout=compact\&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=raphaelrcmelo\&layout=compact\&theme=tokyonight)
 
 ---
 
 ## 🔥 Streak de Contribuições
 
-![GitHub Streak](https://streak-stats.demolab.com?user=raphaelcmelo\&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=raphaelrcmelo\&theme=tokyonight)
 
 ---
 
@@ -105,4 +105,4 @@ Ambiente com múltiplos serviços rodando em container, com proxy reverso e gere
 
 ## 👀 Visitantes
 
-![Visitors](https://komarev.com/ghpvc/?username=raphaelcmelo\&color=blue)
+![Visitors](https://komarev.com/ghpvc/?username=raphaelrcmelo\&color=blue)
